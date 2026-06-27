@@ -91,26 +91,20 @@ header {
   cursor: pointer;
 }
 
-
-.hero {
-  position: relative;
-  overflow: hidden;
-}
-
 .hero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-
   background-image: url("image/Image 2026-06-19 at 22.14.44.jpeg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-
-  transform: scale(1.05);
+  transform: scale(1); /* Remove the extra zoom */
   filter: blur(3px);
+}
 
-  z-index: -2;
+@media (max-width: 768px) {
+  .hero::before {
+    background-position: 70% center;
+    transform: scale(1);
+  }
 }
 .overlay {
   position: absolute;
