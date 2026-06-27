@@ -94,11 +94,7 @@ header {
 
 .hero {
   position: relative;
-  min-height: 100vh;
   overflow: hidden;
-
-  display: flex;
-  align-items: center;
 }
 
 .hero::before {
@@ -115,13 +111,6 @@ header {
   filter: blur(3px);
 
   z-index: -2;
-}
-
-@media (max-width: 768px) {
-  .hero::before {
-    background-size: contain;
-    transform: scale(1);
-  }
 }
 .overlay {
   position: absolute;
