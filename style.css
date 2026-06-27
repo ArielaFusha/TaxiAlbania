@@ -117,6 +117,12 @@ header {
   z-index: -2;
 }
 
+@media (max-width: 768px) {
+  .hero::before {
+    background-size: contain;
+    transform: scale(1);
+  }
+}
 .overlay {
   position: absolute;
   inset: 0;
