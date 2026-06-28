@@ -7,14 +7,30 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
+  width: 100%;
 }
 
 body {
   background: #000;
   color: #fff;
   overflow-x: hidden;
+  width: 100%;
 }
 
+img,
+video,
+iframe {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+section,
+div,
+.container {
+  max-width: 100%;
+}
 
 header {
   position: fixed;
@@ -91,6 +107,7 @@ header {
   cursor: pointer;
 }
 
+
 .hero::before {
   content: "";
   position: absolute;
@@ -112,8 +129,8 @@ header {
     background-position: 70%;
     transform: scale(1);
   }
-
 }
+
 .overlay {
   position: absolute;
   inset: 0;
@@ -125,7 +142,6 @@ header {
   width: 100%;
   max-width: 1600px;
   margin: auto;
-
   padding: 120px 8% 80px;
 }
 
@@ -138,14 +154,14 @@ header {
   line-height: 1.05;
   margin-bottom: 30px;
   font-weight: 800;
-  font-family: 'Times New Roman', Times, serif;
+  font-family: "Times New Roman", Times, serif;
 }
 
 .hero-text p {
   font-size: clamp(1rem, 2vw, 1.4rem);
   line-height: 1.7;
   max-width: 650px;
-  font-family: 'Times New Roman', Times, serif;
+  font-family: "Times New Roman", Times, serif;
 }
 
 .hero-buttons {
@@ -214,6 +230,8 @@ header {
   border-radius: 20px;
   padding: 50px 35px;
   transition: 0.4s;
+  min-width: 0;
+  overflow: hidden;
 }
 
 .card:hover {
@@ -233,7 +251,7 @@ header {
   justify-content: center;
 
   font-size: 2rem;
-  color: black;
+  color: #000;
 }
 
 .card h3 {
@@ -245,293 +263,191 @@ header {
   color: #ddd;
   line-height: 1.7;
   font-size: 1.1rem;
-  font-family: 'Times New Roman', Times, serif;
-}
-
-/*==========================
-POPULAR DESTINATIONS
-==========================*/
-
-.destinations{
-    background:#080808;
-    padding:100px 8%;
-    text-align:center;
-}
-
-.destinations h2{
-    font-size:3rem;
-    color:#ffc107;
-}
-
-.section-intro{
-    max-width:950px;
-    margin:0 auto 60px;
-    color:#d8d8d8;
-    line-height:1.9;
-    font-size:1.15rem;
-    font-family:'Times New Roman', Times, serif;
-}
-
-.destination-grid{
-
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
-
-    gap:30px;
-
-}
-
-.destination-card{
-
-    background:#111;
-
-    border:1px solid rgba(255,193,7,.35);
-
-    border-radius:20px;
-
-    padding:40px 30px;
-
-    transition:.35s;
-
-}
-
-.destination-card:hover{
-
-    transform:translateY(-10px);
-
-    border-color:#ffc107;
-
-}
-
-.destination-icon{
-
-    width:75px;
-    height:75px;
-
-    background:#ffc107;
-
-    color:#000;
-
-    border-radius:50%;
-
-    margin:0 auto 25px;
-
-    display:flex;
-    align-items:center;
-    justify-content:center;
-
-    font-size:1.8rem;
-
-}
-
-.destination-card h3{
-
-    font-size:1.5rem;
-
-    margin-bottom:18px;
-
-}
-
-.destination-card p{
-
-    color:#d8d8d8;
-
-    line-height:1.8;
-
-    font-size:1.05rem;
-
-    margin-bottom:25px;
-
-    font-family:'Times New Roman', Times, serif;
-
-}
-
-.trip-time{
-
-    display:inline-block;
-
-    padding:10px 18px;
-
-    border-radius:50px;
-
-    background:rgba(255,193,7,.12);
-
-    color:#ffc107;
-
-    font-size:.95rem;
-
-    font-weight:bold;
-
-}
-
-.trip-time i{
-
-    margin-right:8px;
-
-}
-
-.destination-cta{
-
-    margin-top:70px;
-
-}
-
-.destination-cta p{
-
-    max-width:850px;
-
-    margin:0 auto 35px;
-
-    color:#d6d6d6;
-
-    line-height:1.9;
-
-    font-size:1.15rem;
-
-}
-
-/*==========================
-EXPLORE ALBANIA
-==========================*/
-
-.explore{
-
-    background:#050505;
-
-    padding:100px 8%;
-
-    text-align:center;
-
-}
-
-.explore h2{
-
-    font-size:3rem;
-
-    color:#ffc107;
-
-}
-
-.explore-content{
-
-    max-width:1100px;
-
-    margin:auto;
-
-}
-
-.explore-content p{
-
-    margin-bottom:35px;
-
-    color:#ddd;
-
-    line-height:2;
-
-    font-size:1.15rem;
-
-    font-family:'Times New Roman', Times, serif;
-
+  font-family: "Times New Roman", Times, serif;
+  overflow-wrap: break-word;
 }
 
 
-
-/*==========================
-CUSTOMER REVIEWS
-==========================*/
-
-.reviews{
-
-    background:#080808;
-
-    padding:100px 8%;
-
-    text-align:center;
-
+.destinations {
+  background: #080808;
+  padding: 100px 8%;
+  text-align: center;
 }
 
-.reviews h2{
-
-    font-size:3rem;
-
-    color:#ffc107;
-
+.destinations h2 {
+  font-size: 3rem;
+  color: #ffc107;
 }
 
-.review-grid{
-
-    display:grid;
-
-    grid-template-columns:repeat(3,1fr);
-
-    gap:35px;
-
-    margin-top:60px;
-
+.section-intro {
+  max-width: 950px;
+  margin: 0 auto 60px;
+  color: #d8d8d8;
+  line-height: 1.9;
+  font-size: 1.15rem;
+  font-family: "Times New Roman", Times, serif;
 }
 
-.review-card{
-
-    background:#111;
-
-    border:1px solid rgba(255,193,7,.35);
-
-    border-radius:20px;
-
-    padding:40px 35px;
-
-    transition:.35s;
-
+.destination-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
 }
 
-.review-card:hover{
-
-    transform:translateY(-10px);
-
-    border-color:#ffc107;
-
+.destination-card {
+  background: #111;
+  border: 1px solid rgba(255, 193, 7, .35);
+  border-radius: 20px;
+  padding: 40px 30px;
+  transition: .35s;
+  min-width: 0;
+  overflow: hidden;
 }
 
-.stars{
-
-    color:#ffc107;
-
-    font-size:1.3rem;
-
-    margin-bottom:25px;
-
+.destination-card:hover {
+  transform: translateY(-10px);
+  border-color: #ffc107;
 }
 
-.review-card p{
+.destination-icon {
+  width: 75px;
+  height: 75px;
+  background: #ffc107;
+  color: #000;
+  border-radius: 50%;
+  margin: 0 auto 25px;
 
-    color:#ddd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 
-    line-height:1.9;
-
-    font-size:1.08rem;
-
-    font-family:'Times New Roman', Times, serif;
-
-    margin-bottom:30px;
-
+  font-size: 1.8rem;
 }
 
-.review-card h4{
-
-    color:#ffc107;
-
-    font-size:1.05rem;
-
-    font-weight:bold;
-
+.destination-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 18px;
 }
 
+.destination-card p {
+  color: #d8d8d8;
+  line-height: 1.8;
+  font-size: 1.05rem;
+  margin-bottom: 25px;
+  font-family: "Times New Roman", Times, serif;
+  overflow-wrap: break-word;
+}
+
+.trip-time {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 50px;
+  background: rgba(255, 193, 7, .12);
+  color: #ffc107;
+  font-size: .95rem;
+  font-weight: bold;
+}
+
+.trip-time i {
+  margin-right: 8px;
+}
+
+.destination-cta {
+  margin-top: 70px;
+}
+
+.destination-cta p {
+  max-width: 850px;
+  margin: 0 auto 35px;
+  color: #d6d6d6;
+  line-height: 1.9;
+  font-size: 1.15rem;
+}
+
+
+.explore {
+  background: #050505;
+  padding: 100px 8%;
+  text-align: center;
+}
+
+.explore h2 {
+  font-size: 3rem;
+  color: #ffc107;
+}
+
+.explore-content {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.explore-content p {
+  margin-bottom: 35px;
+  color: #ddd;
+  line-height: 2;
+  font-size: 1.15rem;
+  font-family: "Times New Roman", Times, serif;
+}
+
+
+.reviews {
+  background: #080808;
+  padding: 100px 8%;
+  text-align: center;
+}
+
+.reviews h2 {
+  font-size: 3rem;
+  color: #ffc107;
+}
+
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+  margin-top: 60px;
+}
+
+.review-card {
+  background: #111;
+  border: 1px solid rgba(255, 193, 7, 0.35);
+  border-radius: 20px;
+  padding: 40px 35px;
+  transition: 0.35s;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.review-card:hover {
+  transform: translateY(-10px);
+  border-color: #ffc107;
+}
+
+.stars {
+  color: #ffc107;
+  font-size: 1.3rem;
+  margin-bottom: 25px;
+}
+
+.review-card p {
+  color: #ddd;
+  line-height: 1.9;
+  font-size: 1.08rem;
+  font-family: "Times New Roman", Times, serif;
+  margin-bottom: 30px;
+  overflow-wrap: break-word;
+}
+
+.review-card h4 {
+  color: #ffc107;
+  font-size: 1.05rem;
+  font-weight: bold;
+}
 
 
 .book-section {
   background: #ffc107;
-  color: black;
-
+  color: #000;
   padding: 100px 8%;
 
   display: flex;
@@ -542,6 +458,7 @@ CUSTOMER REVIEWS
 .book-left,
 .book-right {
   flex: 1;
+  min-width: 0;
 }
 
 .book-left h2 {
@@ -551,7 +468,7 @@ CUSTOMER REVIEWS
 .small-line {
   width: 80px;
   height: 5px;
-  background: black;
+  background: #000;
   margin: 25px 0;
 }
 
@@ -567,10 +484,9 @@ CUSTOMER REVIEWS
 
 .book-action {
   flex: 1;
-
   text-decoration: none;
-  background: black;
-  color: white;
+  background: #000;
+  color: #fff;
 
   padding: 20px;
   text-align: center;
@@ -592,7 +508,6 @@ CUSTOMER REVIEWS
 
 .contact-info p {
   font-size: 1.5rem;
-  margin-bottom: 25px;
 }
 
 
@@ -628,6 +543,7 @@ footer {
   color: #ccc;
   line-height: 1.8;
   margin-bottom: 20px;
+  overflow-wrap: break-word;
 }
 
 .copyright {
@@ -640,6 +556,7 @@ footer {
 
 
 @media (max-width: 1200px) {
+
   .hero-text h1 {
     font-size: 4rem;
   }
@@ -647,10 +564,20 @@ footer {
   .cards {
     grid-template-columns: repeat(2, 1fr);
   }
+
+  .destination-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .review-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
 }
 
 
 @media (max-width: 1000px) {
+
   .book-btn {
     display: none;
   }
@@ -665,6 +592,7 @@ footer {
     left: 0;
 
     width: 100%;
+
     background: rgba(0, 0, 0, 0.95);
 
     flex-direction: column;
@@ -693,10 +621,6 @@ footer {
     justify-content: center;
   }
 
-  .cards {
-    grid-template-columns: 1fr;
-  }
-
   .book-section {
     flex-direction: column;
     text-align: center;
@@ -718,17 +642,28 @@ footer {
   .socials {
     justify-content: center;
   }
+
 }
 
 
-
 @media (max-width: 600px) {
+
+  html,
+  body {
+    overflow-x: hidden;
+    width: 100%;
+  }
+
   .navbar {
     padding: 0 5%;
   }
 
   .logo {
     font-size: 1.5rem;
+  }
+
+  .hero-content {
+    padding: 120px 5% 70px;
   }
 
   .hero-text h1 {
@@ -749,26 +684,107 @@ footer {
     text-align: center;
   }
 
-  .why-us {
-    padding: 80px 5%;
+  
+
+  .why-us,
+  .destinations,
+  .explore,
+  .reviews,
+  .book-section {
+    padding-left: 5%;
+    padding-right: 5%;
   }
 
+
   .why-us h2,
+  .destinations h2,
+  .explore h2,
+  .reviews h2,
   .book-left h2 {
     font-size: 2.3rem;
   }
 
+
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
   .card {
-    padding: 40px 25px;
+    padding: 22px 15px;
   }
 
   .card h3 {
-    font-size: 1.6rem;
+    font-size: 1.15rem;
+    margin: 18px 0 12px;
   }
 
-  .book-section {
-    padding: 80px 5%;
+  .card p {
+    font-size: .9rem;
+    line-height: 1.5;
   }
+
+  .icon {
+    width: 60px;
+    height: 60px;
+    font-size: 1.4rem;
+  }
+
+
+  .destination-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .destination-card {
+    padding: 20px 15px;
+  }
+
+  .destination-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .destination-card p {
+    font-size: .88rem;
+    line-height: 1.5;
+  }
+
+  .destination-icon {
+    width: 55px;
+    height: 55px;
+    font-size: 1.3rem;
+  }
+
+  .trip-time {
+    font-size: .8rem;
+    padding: 8px 12px;
+  }
+
+
+  .review-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .review-card {
+    padding: 20px 15px;
+  }
+
+  .review-card p {
+    font-size: .9rem;
+    line-height: 1.5;
+  }
+
+  .review-card h4 {
+    font-size: .95rem;
+  }
+
+  .stars {
+    font-size: 1rem;
+  }
+
+  /* BOOK SECTION */
 
   .contact-info p {
     font-size: 1.2rem;
@@ -781,5 +797,5 @@ footer {
   .footer-logo {
     font-size: 1.7rem;
   }
-}
 
+}
