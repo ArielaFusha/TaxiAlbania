@@ -134,7 +134,7 @@ header {
 }
 
 .hero-text h1 {
-  font-size: clamp(3rem, 7vw, 6rem);
+  font-size: clamp(2rem, 5vw, 3rem);
   line-height: 1.05;
   margin-bottom: 30px;
   font-weight: 800;
@@ -247,6 +247,286 @@ header {
   font-size: 1.1rem;
   font-family: 'Times New Roman', Times, serif;
 }
+
+/*==========================
+POPULAR DESTINATIONS
+==========================*/
+
+.destinations{
+    background:#080808;
+    padding:100px 8%;
+    text-align:center;
+}
+
+.destinations h2{
+    font-size:3rem;
+    color:#ffc107;
+}
+
+.section-intro{
+    max-width:950px;
+    margin:0 auto 60px;
+    color:#d8d8d8;
+    line-height:1.9;
+    font-size:1.15rem;
+    font-family:'Times New Roman', Times, serif;
+}
+
+.destination-grid{
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+
+    gap:30px;
+
+}
+
+.destination-card{
+
+    background:#111;
+
+    border:1px solid rgba(255,193,7,.35);
+
+    border-radius:20px;
+
+    padding:40px 30px;
+
+    transition:.35s;
+
+}
+
+.destination-card:hover{
+
+    transform:translateY(-10px);
+
+    border-color:#ffc107;
+
+}
+
+.destination-icon{
+
+    width:75px;
+    height:75px;
+
+    background:#ffc107;
+
+    color:#000;
+
+    border-radius:50%;
+
+    margin:0 auto 25px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:1.8rem;
+
+}
+
+.destination-card h3{
+
+    font-size:1.5rem;
+
+    margin-bottom:18px;
+
+}
+
+.destination-card p{
+
+    color:#d8d8d8;
+
+    line-height:1.8;
+
+    font-size:1.05rem;
+
+    margin-bottom:25px;
+
+    font-family:'Times New Roman', Times, serif;
+
+}
+
+.trip-time{
+
+    display:inline-block;
+
+    padding:10px 18px;
+
+    border-radius:50px;
+
+    background:rgba(255,193,7,.12);
+
+    color:#ffc107;
+
+    font-size:.95rem;
+
+    font-weight:bold;
+
+}
+
+.trip-time i{
+
+    margin-right:8px;
+
+}
+
+.destination-cta{
+
+    margin-top:70px;
+
+}
+
+.destination-cta p{
+
+    max-width:850px;
+
+    margin:0 auto 35px;
+
+    color:#d6d6d6;
+
+    line-height:1.9;
+
+    font-size:1.15rem;
+
+}
+
+/*==========================
+EXPLORE ALBANIA
+==========================*/
+
+.explore{
+
+    background:#050505;
+
+    padding:100px 8%;
+
+    text-align:center;
+
+}
+
+.explore h2{
+
+    font-size:3rem;
+
+    color:#ffc107;
+
+}
+
+.explore-content{
+
+    max-width:1100px;
+
+    margin:auto;
+
+}
+
+.explore-content p{
+
+    margin-bottom:35px;
+
+    color:#ddd;
+
+    line-height:2;
+
+    font-size:1.15rem;
+
+    font-family:'Times New Roman', Times, serif;
+
+}
+
+
+
+/*==========================
+CUSTOMER REVIEWS
+==========================*/
+
+.reviews{
+
+    background:#080808;
+
+    padding:100px 8%;
+
+    text-align:center;
+
+}
+
+.reviews h2{
+
+    font-size:3rem;
+
+    color:#ffc107;
+
+}
+
+.review-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:35px;
+
+    margin-top:60px;
+
+}
+
+.review-card{
+
+    background:#111;
+
+    border:1px solid rgba(255,193,7,.35);
+
+    border-radius:20px;
+
+    padding:40px 35px;
+
+    transition:.35s;
+
+}
+
+.review-card:hover{
+
+    transform:translateY(-10px);
+
+    border-color:#ffc107;
+
+}
+
+.stars{
+
+    color:#ffc107;
+
+    font-size:1.3rem;
+
+    margin-bottom:25px;
+
+}
+
+.review-card p{
+
+    color:#ddd;
+
+    line-height:1.9;
+
+    font-size:1.08rem;
+
+    font-family:'Times New Roman', Times, serif;
+
+    margin-bottom:30px;
+
+}
+
+.review-card h4{
+
+    color:#ffc107;
+
+    font-size:1.05rem;
+
+    font-weight:bold;
+
+}
+
+
 
 .book-section {
   background: #ffc107;
@@ -502,3 +782,4 @@ footer {
     font-size: 1.7rem;
   }
 }
+
